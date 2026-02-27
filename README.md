@@ -1,1 +1,9 @@
 # UNP_PROJECT_BI_WITH_POWER_BI_NETFLIX_USERBASE_DATA_ANALYSIS
+
+
+
+
+
+PROJECT PBIX FILE: https://drive.google.com/file/d/1nfo08yfJMoB1j2gMMqIhHUQ6pQ2ScE7O/view?usp=drivesdk
+
+PROJECT PDF FILE: 
